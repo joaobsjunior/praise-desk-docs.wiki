@@ -1,5 +1,3 @@
-# Política de Privacidade
-
 Bem-vindo ao **Praise Desk**. Nós respeitamos sua privacidade e estamos comprometidos em proteger suas informações. Esta política de privacidade descreve como coletamos, usamos e protegemos seus dados ao usar nosso aplicativo.
 
 ## 1. Informações Coletadas
